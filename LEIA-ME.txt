@@ -1,0 +1,23 @@
+CARRO PLAYER - como gerar o APK
+
+OPCAO A - Android Studio (PC)
+1. Instale o Android Studio e abra esta pasta (File > Open).
+2. Aguarde o Gradle sincronizar (precisa de internet).
+3. Menu Build > Build App Bundle(s) / APK(s) > Build APK(s).
+4. O arquivo fica em app/build/outputs/apk/debug/app-debug.apk
+
+OPCAO B - Online com GitHub (sem instalar nada)
+1. Crie conta no github.com e um repositorio novo.
+2. Envie todo o conteudo desta pasta (incluindo a pasta .github).
+3. Aba Actions > Build APK > Run workflow.
+4. Ao terminar, baixe o artefato CarroPlayer-apk (o app-debug.apk).
+
+INSTALAR NA CENTRAL
+1. Copie o app-debug.apk para a raiz de um pendrive FAT32.
+2. Ligue na USB de dados da central, ative "fontes desconhecidas" e instale pelo gerenciador de arquivos.
+
+USO
+- Na primeira abertura, aceite as permissoes de armazenamento e microfone.
+- Botao verde de microfone: diga "proxima", "anterior", "pausar", "continuar" ou "tocar NOME DA MUSICA".
+- A trava de video vem ligada; desligue so com o carro parado.
+- Se o microfone nao funcionar, a central nao tem servico de reconhecimento de voz instalado.
